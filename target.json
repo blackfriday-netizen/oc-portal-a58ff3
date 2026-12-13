@@ -1,5 +1,5 @@
 {
-  "target": "https://qaobd-105-156-196-76.run.pinggy-free.link",
+  "target": "https://qiejz-105-156-196-76.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://a2a84073231bfb33-105-156-196-76.serveousercontent.com",
+      "url": "https://4012ccf514d9b8ce-105-156-196-76.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://rich-wings-strive.loca.lt",
+      "url": "https://five-frogs-wonder.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://qaobd-105-156-196-76.run.pinggy-free.link",
+      "url": "https://qiejz-105-156-196-76.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-13T14:25:13Z"
+  "updated": "2026-12-13T15:25:51Z"
 }
