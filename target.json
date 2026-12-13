@@ -1,5 +1,5 @@
 {
-  "target": "https://svesz-105-156-196-76.run.pinggy-free.link",
+  "target": "https://tlytj-105-156-196-76.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://59e891a1fadebacc-105-156-196-76.serveousercontent.com",
-      "state": "DEGRADED:DEAD:502"
+      "url": "https://4ee542f914dd2fab-105-156-196-76.serveousercontent.com",
+      "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://stupid-maps-spend.loca.lt",
+      "url": "https://five-breads-marry.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://svesz-105-156-196-76.run.pinggy-free.link",
+      "url": "https://tlytj-105-156-196-76.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-13T18:04:40Z"
+  "updated": "2026-12-13T19:05:26Z"
 }
