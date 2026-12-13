@@ -1,5 +1,5 @@
 {
-  "target": "https://nzeav-105-156-196-76.run.pinggy-free.link",
+  "target": "https://gdxne-105-156-196-76.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://a6fc7d76fb2f73ea-105-156-196-76.serveousercontent.com",
+      "url": "https://e4728a3223bd4fa0-105-156-196-76.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://five-frogs-wonder.loca.lt",
+      "url": "https://smart-spies-move.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://nzeav-105-156-196-76.run.pinggy-free.link",
+      "url": "https://gdxne-105-156-196-76.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-13T16:25:35Z"
+  "updated": "2026-12-13T17:26:10Z"
 }
