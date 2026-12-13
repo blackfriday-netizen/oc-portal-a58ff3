@@ -1,5 +1,5 @@
 {
-  "target": "https://xumli-105-158-144-181.run.pinggy-free.link",
+  "target": "https://yfpzp-105-156-196-76.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://a2e9055dbba0deaf-105-158-144-181.serveousercontent.com",
+      "url": "https://c5d5cc2039a74bac-105-156-196-76.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://forty-dolls-battle.loca.lt",
+      "url": "https://calm-pens-notice.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://xumli-105-158-144-181.run.pinggy-free.link",
+      "url": "https://yfpzp-105-156-196-76.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-13T08:48:16Z"
+  "updated": "2026-12-13T09:24:04Z"
 }
