@@ -1,0 +1,27 @@
+{
+  "target": "https://wrvjz-105-158-144-181.run.pinggy-free.link",
+  "active_provider": "pinggy",
+  "tiers": [
+    {
+      "provider": "ngrok",
+      "url": "https://dish-tannery-endowment.ngrok-free.dev",
+      "state": "DEGRADED:BLOCKED:ERR_NGROK_725"
+    },
+    {
+      "provider": "serveo",
+      "url": "https://ce2d9caa1cc84c2b-105-158-144-181.serveousercontent.com",
+      "state": "OK"
+    },
+    {
+      "provider": "localtunnel",
+      "url": "https://forty-dolls-battle.loca.lt",
+      "state": "OK"
+    },
+    {
+      "provider": "pinggy",
+      "url": "https://wrvjz-105-158-144-181.run.pinggy-free.link",
+      "state": "OK"
+    }
+  ],
+  "updated": "2026-12-13T07:50:09Z"
+}
