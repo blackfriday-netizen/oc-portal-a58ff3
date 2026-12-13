@@ -1,5 +1,5 @@
 {
-  "target": "https://tlytj-105-156-196-76.run.pinggy-free.link",
+  "target": "https://zbwia-105-156-196-76.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://4ee542f914dd2fab-105-156-196-76.serveousercontent.com",
+      "url": "https://667e35af5740e03e-105-156-196-76.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://five-breads-marry.loca.lt",
-      "state": "OK"
+      "url": "https://tangy-queens-relax.loca.lt",
+      "state": "DEGRADED:UNREACHABLE"
     },
     {
       "provider": "pinggy",
-      "url": "https://tlytj-105-156-196-76.run.pinggy-free.link",
+      "url": "https://zbwia-105-156-196-76.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-13T19:05:26Z"
+  "updated": "2026-12-13T20:05:03Z"
 }
