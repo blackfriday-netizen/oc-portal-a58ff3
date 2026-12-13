@@ -1,5 +1,5 @@
 {
-  "target": "https://dloez-105-156-196-76.run.pinggy-free.link",
+  "target": "https://svesz-105-156-196-76.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,8 +9,8 @@
     },
     {
       "provider": "serveo",
-      "url": "https://e521b37320f0586b-105-156-196-76.serveousercontent.com",
-      "state": "OK"
+      "url": "https://59e891a1fadebacc-105-156-196-76.serveousercontent.com",
+      "state": "DEGRADED:DEAD:502"
     },
     {
       "provider": "localtunnel",
@@ -19,9 +19,9 @@
     },
     {
       "provider": "pinggy",
-      "url": "https://dloez-105-156-196-76.run.pinggy-free.link",
+      "url": "https://svesz-105-156-196-76.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-13T17:54:44Z"
+  "updated": "2026-12-13T18:04:40Z"
 }
