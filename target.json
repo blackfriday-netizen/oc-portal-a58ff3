@@ -1,5 +1,5 @@
 {
-  "target": "https://yfpzp-105-156-196-76.run.pinggy-free.link",
+  "target": "https://vvzej-105-156-196-76.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://c5d5cc2039a74bac-105-156-196-76.serveousercontent.com",
+      "url": "https://ed031f99403a0dd0-105-156-196-76.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://calm-pens-notice.loca.lt",
+      "url": "https://rich-wings-strive.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://yfpzp-105-156-196-76.run.pinggy-free.link",
+      "url": "https://vvzej-105-156-196-76.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-13T09:24:04Z"
+  "updated": "2026-12-13T10:24:56Z"
 }
