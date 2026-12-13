@@ -1,5 +1,5 @@
 {
-  "target": "https://gdxne-105-156-196-76.run.pinggy-free.link",
+  "target": "https://dloez-105-156-196-76.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://e4728a3223bd4fa0-105-156-196-76.serveousercontent.com",
+      "url": "https://e521b37320f0586b-105-156-196-76.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://smart-spies-move.loca.lt",
+      "url": "https://stupid-maps-spend.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://gdxne-105-156-196-76.run.pinggy-free.link",
+      "url": "https://dloez-105-156-196-76.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-13T17:26:10Z"
+  "updated": "2026-12-13T17:54:44Z"
 }
