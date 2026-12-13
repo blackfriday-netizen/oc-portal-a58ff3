@@ -1,5 +1,5 @@
 {
-  "target": "https://ioquq-105-156-196-76.run.pinggy-free.link",
+  "target": "https://blbfc-105-156-196-76.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://d44dcb8b422bfc6a-105-156-196-76.serveousercontent.com",
+      "url": "https://7897b020bbdca108-105-156-196-76.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://young-paws-stick.loca.lt",
+      "url": "https://olive-dogs-shop.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://ioquq-105-156-196-76.run.pinggy-free.link",
+      "url": "https://blbfc-105-156-196-76.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-13T20:16:54Z"
+  "updated": "2026-12-13T21:17:46Z"
 }
