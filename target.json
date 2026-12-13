@@ -1,5 +1,5 @@
 {
-  "target": "https://qiejz-105-156-196-76.run.pinggy-free.link",
+  "target": "https://nzeav-105-156-196-76.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "provider": "serveo",
-      "url": "https://4012ccf514d9b8ce-105-156-196-76.serveousercontent.com",
+      "url": "https://a6fc7d76fb2f73ea-105-156-196-76.serveousercontent.com",
       "state": "OK"
     },
     {
@@ -19,9 +19,9 @@
     },
     {
       "provider": "pinggy",
-      "url": "https://qiejz-105-156-196-76.run.pinggy-free.link",
+      "url": "https://nzeav-105-156-196-76.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-13T15:25:51Z"
+  "updated": "2026-12-13T16:25:35Z"
 }
