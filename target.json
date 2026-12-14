@@ -1,5 +1,5 @@
 {
-  "target": "https://ftldx-105-156-196-76.run.pinggy-free.link",
+  "target": "https://yhsnn-105-156-196-76.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://520e51078c469373-105-156-196-76.serveousercontent.com",
+      "url": "https://f8059894bc99c643-105-156-196-76.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://wise-birds-train.loca.lt",
+      "url": "https://loud-schools-relax.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://ftldx-105-156-196-76.run.pinggy-free.link",
+      "url": "https://yhsnn-105-156-196-76.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-14T01:18:31Z"
+  "updated": "2026-12-14T02:18:13Z"
 }
