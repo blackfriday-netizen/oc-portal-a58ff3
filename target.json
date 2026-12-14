@@ -9,12 +9,12 @@
     },
     {
       "provider": "serveo",
-      "url": "https://aa37a446a34f8a13-105-156-196-76.serveousercontent.com",
+      "url": "https://9f8d8a1a827a6a87-105-156-196-76.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://large-nights-open.loca.lt",
+      "url": "https://nine-cobras-bathe.loca.lt",
       "state": "OK"
     },
     {
@@ -23,5 +23,5 @@
       "state": "OK"
     }
   ],
-  "updated": "2026-12-14T08:18:37Z"
+  "updated": "2026-12-14T08:57:42Z"
 }
