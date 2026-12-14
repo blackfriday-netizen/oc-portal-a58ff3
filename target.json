@@ -1,5 +1,5 @@
 {
-  "target": "https://vlbtd-196-217-19-48.run.pinggy-free.link",
+  "target": "https://ekrgt-196-217-19-48.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://344919f7d153c261-196-217-19-48.serveousercontent.com",
+      "url": "https://cf6bff8ed865db3b-196-217-19-48.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://hip-cups-jog.loca.lt",
+      "url": "https://early-animals-chew.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://vlbtd-196-217-19-48.run.pinggy-free.link",
+      "url": "https://ekrgt-196-217-19-48.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-14T19:19:00Z"
+  "updated": "2026-12-14T20:19:05Z"
 }
