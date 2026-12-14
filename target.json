@@ -1,5 +1,5 @@
 {
-  "target": "https://lrefa-105-156-196-76.run.pinggy-free.link",
+  "target": "https://zqrzy-105-156-196-76.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "provider": "serveo",
-      "url": "https://3d2d996571a1a4ac-105-156-196-76.serveousercontent.com",
+      "url": "https://6d30fa71a5d6bbb3-105-156-196-76.serveousercontent.com",
       "state": "OK"
     },
     {
@@ -19,9 +19,9 @@
     },
     {
       "provider": "pinggy",
-      "url": "https://lrefa-105-156-196-76.run.pinggy-free.link",
+      "url": "https://zqrzy-105-156-196-76.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-14T09:11:09Z"
+  "updated": "2026-12-14T09:18:50Z"
 }
