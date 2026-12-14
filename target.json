@@ -1,5 +1,5 @@
 {
-  "target": "https://rzksq-196-217-19-48.run.pinggy-free.link",
+  "target": "https://yyheo-196-217-19-48.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://253dae853b8cf949-196-217-19-48.serveousercontent.com",
+      "url": "https://eea9235303665e6a-196-217-19-48.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://yummy-paws-itch.loca.lt",
+      "url": "https://pretty-dolls-jump.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://rzksq-196-217-19-48.run.pinggy-free.link",
+      "url": "https://yyheo-196-217-19-48.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-14T14:54:44Z"
+  "updated": "2026-12-14T15:54:48Z"
 }
