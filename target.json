@@ -1,5 +1,5 @@
 {
-  "target": "https://wxabz-196-217-19-48.run.pinggy-free.link",
+  "target": "https://edzmi-196-217-19-48.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://aa79374b816b68f1-196-217-19-48.serveousercontent.com",
-      "state": "DEGRADED:UNREACHABLE"
+      "url": "https://f945c8721cc49473-196-217-19-48.serveousercontent.com",
+      "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://early-peas-learn.loca.lt",
+      "url": "https://violet-grapes-obey.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://wxabz-196-217-19-48.run.pinggy-free.link",
+      "url": "https://edzmi-196-217-19-48.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-14T16:57:55Z"
+  "updated": "2026-12-14T17:55:06Z"
 }
