@@ -1,27 +1,27 @@
 {
-  "target": "https://zqrzy-105-156-196-76.run.pinggy-free.link",
+  "target": "https://iydxz-196-217-19-48.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
       "provider": "ngrok",
       "url": "https://dish-tannery-endowment.ngrok-free.dev",
-      "state": "DEGRADED:BLOCKED:ERR_NGROK_725"
+      "state": "DEGRADED:UNREACHABLE"
     },
     {
       "provider": "serveo",
-      "url": "https://6d30fa71a5d6bbb3-105-156-196-76.serveousercontent.com",
+      "url": "https://679e9c2145c09dce-196-217-19-48.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://nine-cobras-bathe.loca.lt",
+      "url": "https://clear-spies-clap.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://zqrzy-105-156-196-76.run.pinggy-free.link",
+      "url": "https://iydxz-196-217-19-48.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-14T09:18:54Z"
+  "updated": "2026-12-14T09:24:25Z"
 }
