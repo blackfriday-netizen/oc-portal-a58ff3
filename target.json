@@ -1,5 +1,5 @@
 {
-  "target": "https://lrtbw-196-217-19-48.run.pinggy-free.link",
+  "target": "https://hkyhe-196-217-19-48.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://986d8d271543049e-196-217-19-48.serveousercontent.com",
+      "url": "https://b9604870fc3ead14-196-217-19-48.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://gold-ravens-own.loca.lt",
+      "url": "https://itchy-monkeys-sneeze.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://lrtbw-196-217-19-48.run.pinggy-free.link",
+      "url": "https://hkyhe-196-217-19-48.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-14T09:53:21Z"
+  "updated": "2026-12-14T10:53:19Z"
 }
