@@ -1,5 +1,5 @@
 {
-  "target": "https://wxyzt-105-156-196-76.run.pinggy-free.link",
+  "target": "https://pwnto-105-156-196-76.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://2372fc3d7ab1cd9f-105-156-196-76.serveousercontent.com",
+      "url": "https://4b5f461299fecc57-105-156-196-76.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://spotty-tips-send.loca.lt",
+      "url": "https://petite-bars-brake.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://wxyzt-105-156-196-76.run.pinggy-free.link",
+      "url": "https://pwnto-105-156-196-76.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-14T03:18:34Z"
+  "updated": "2026-12-14T04:18:19Z"
 }
