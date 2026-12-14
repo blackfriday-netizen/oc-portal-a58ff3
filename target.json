@@ -1,5 +1,5 @@
 {
-  "target": "https://wnxdr-105-156-196-76.run.pinggy-free.link",
+  "target": "https://pnamd-105-156-196-76.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "provider": "serveo",
-      "url": "https://6f13fdc43377d71d-105-156-196-76.serveousercontent.com",
+      "url": "https://a341714293a2ac3f-105-156-196-76.serveousercontent.com",
       "state": "OK"
     },
     {
@@ -19,9 +19,9 @@
     },
     {
       "provider": "pinggy",
-      "url": "https://wnxdr-105-156-196-76.run.pinggy-free.link",
+      "url": "https://pnamd-105-156-196-76.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-14T05:18:18Z"
+  "updated": "2026-12-14T06:18:13Z"
 }
