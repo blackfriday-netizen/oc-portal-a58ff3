@@ -1,27 +1,27 @@
 {
-  "target": "https://iydxz-196-217-19-48.run.pinggy-free.link",
+  "target": "https://lrtbw-196-217-19-48.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
       "provider": "ngrok",
       "url": "https://dish-tannery-endowment.ngrok-free.dev",
-      "state": "DEGRADED:UNREACHABLE"
+      "state": "DEGRADED:BLOCKED:ERR_NGROK_725"
     },
     {
       "provider": "serveo",
-      "url": "https://679e9c2145c09dce-196-217-19-48.serveousercontent.com",
+      "url": "https://986d8d271543049e-196-217-19-48.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://clear-spies-clap.loca.lt",
+      "url": "https://gold-ravens-own.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://iydxz-196-217-19-48.run.pinggy-free.link",
+      "url": "https://lrtbw-196-217-19-48.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-14T09:24:30Z"
+  "updated": "2026-12-14T09:53:14Z"
 }
