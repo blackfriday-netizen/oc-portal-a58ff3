@@ -9,8 +9,8 @@
     },
     {
       "provider": "serveo",
-      "url": "https://9566b45a1120d747-196-217-19-48.serveousercontent.com",
-      "state": "OK"
+      "url": "https://aa79374b816b68f1-196-217-19-48.serveousercontent.com",
+      "state": "DEGRADED:UNREACHABLE"
     },
     {
       "provider": "localtunnel",
@@ -23,5 +23,5 @@
       "state": "OK"
     }
   ],
-  "updated": "2026-12-14T16:55:50Z"
+  "updated": "2026-12-14T16:57:49Z"
 }
