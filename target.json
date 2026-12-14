@@ -1,5 +1,5 @@
 {
-  "target": "https://fcxxw-105-156-196-76.run.pinggy-free.link",
+  "target": "https://woglx-105-156-196-76.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://7943dd2115a33e47-105-156-196-76.serveousercontent.com",
+      "url": "https://cbc3661026a6afad-105-156-196-76.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://public-heads-scream.loca.lt",
+      "url": "https://free-towns-live.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://fcxxw-105-156-196-76.run.pinggy-free.link",
+      "url": "https://woglx-105-156-196-76.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-13T23:17:18Z"
+  "updated": "2026-12-14T00:17:53Z"
 }
