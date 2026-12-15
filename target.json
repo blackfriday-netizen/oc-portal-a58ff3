@@ -1,5 +1,5 @@
 {
-  "target": "https://ifenn-41-249-8-89.run.pinggy-free.link",
+  "target": "https://txnth-41-249-8-89.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "provider": "serveo",
-      "url": "https://6653f247c2b8df84-41-249-8-89.serveousercontent.com",
+      "url": "https://8e7debdd098445d1-41-249-8-89.serveousercontent.com",
       "state": "OK"
     },
     {
@@ -19,9 +19,9 @@
     },
     {
       "provider": "pinggy",
-      "url": "https://ifenn-41-249-8-89.run.pinggy-free.link",
+      "url": "https://txnth-41-249-8-89.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-15T18:43:16Z"
+  "updated": "2026-12-15T19:43:47Z"
 }
