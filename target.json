@@ -1,5 +1,5 @@
 {
-  "target": "https://wabbw-41-249-8-89.run.pinggy-free.link",
+  "target": "https://rlsrr-41-249-8-89.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://8b582dd1fb75d0ab-41-249-8-89.serveousercontent.com",
+      "url": "https://e6b92ec4368c867c-41-249-8-89.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://breezy-poems-design.loca.lt",
+      "url": "https://shy-buses-shout.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://wabbw-41-249-8-89.run.pinggy-free.link",
+      "url": "https://rlsrr-41-249-8-89.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-15T15:26:22Z"
+  "updated": "2026-12-15T16:26:39Z"
 }
