@@ -1,27 +1,27 @@
 {
-  "target": "https://irnsq-196-217-19-48.run.pinggy-free.link",
+  "target": "https://eljda-41-249-8-89.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
       "provider": "ngrok",
       "url": "https://dish-tannery-endowment.ngrok-free.dev",
-      "state": "DEGRADED:BLOCKED:ERR_NGROK_725"
+      "state": "DEGRADED:UNREACHABLE"
     },
     {
       "provider": "serveo",
       "url": "https://f70bf1344c74d98a-196-217-19-48.serveousercontent.com",
-      "state": "OK"
+      "state": "DEGRADED:DEAD:502"
     },
     {
       "provider": "localtunnel",
-      "url": "https://twelve-worlds-create.loca.lt",
+      "url": "https://odd-clubs-hope.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://irnsq-196-217-19-48.run.pinggy-free.link",
+      "url": "https://eljda-41-249-8-89.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-15T09:20:45Z"
+  "updated": "2026-12-15T09:25:23Z"
 }
