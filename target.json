@@ -1,5 +1,5 @@
 {
-  "target": "https://xvpbl-41-249-8-89.run.pinggy-free.link",
+  "target": "https://mvcsn-41-249-8-89.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://5457920f02b63e8a-41-249-8-89.serveousercontent.com",
+      "url": "https://87f7d76c181be000-41-249-8-89.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://new-beans-see.loca.lt",
+      "url": "https://ripe-dolls-read.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://xvpbl-41-249-8-89.run.pinggy-free.link",
+      "url": "https://mvcsn-41-249-8-89.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-15T22:43:40Z"
+  "updated": "2026-12-15T23:44:32Z"
 }
