@@ -1,5 +1,5 @@
 {
-  "target": "https://qgolc-196-217-19-48.run.pinggy-free.link",
+  "target": "https://irnsq-196-217-19-48.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://c1ace5011588652c-196-217-19-48.serveousercontent.com",
+      "url": "https://f70bf1344c74d98a-196-217-19-48.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://proud-corners-say.loca.lt",
+      "url": "https://twelve-worlds-create.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://qgolc-196-217-19-48.run.pinggy-free.link",
+      "url": "https://irnsq-196-217-19-48.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-15T08:20:57Z"
+  "updated": "2026-12-15T09:20:41Z"
 }
