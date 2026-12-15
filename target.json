@@ -1,5 +1,5 @@
 {
-  "target": "https://eurlp-41-249-8-89.run.pinggy-free.link",
+  "target": "https://wabbw-41-249-8-89.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://8a92293983429374-41-249-8-89.serveousercontent.com",
+      "url": "https://8b582dd1fb75d0ab-41-249-8-89.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://quiet-weeks-invent.loca.lt",
+      "url": "https://breezy-poems-design.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://eurlp-41-249-8-89.run.pinggy-free.link",
+      "url": "https://wabbw-41-249-8-89.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-15T14:26:14Z"
+  "updated": "2026-12-15T15:26:17Z"
 }
