@@ -1,5 +1,5 @@
 {
-  "target": "https://gaozf-41-249-8-89.run.pinggy-free.link",
+  "target": "https://xvpbl-41-249-8-89.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://4dd7260c2b37fdd3-41-249-8-89.serveousercontent.com",
+      "url": "https://5457920f02b63e8a-41-249-8-89.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://floppy-glasses-try.loca.lt",
+      "url": "https://new-beans-see.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://gaozf-41-249-8-89.run.pinggy-free.link",
+      "url": "https://xvpbl-41-249-8-89.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-15T21:44:19Z"
+  "updated": "2026-12-15T22:43:36Z"
 }
