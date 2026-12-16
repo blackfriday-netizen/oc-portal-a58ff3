@@ -1,6 +1,6 @@
 {
-  "target": "https://byenm-196-206-135-90.run.pinggy-free.link",
-  "active_provider": "pinggy",
+  "target": "https://98506e358ef692c6-196-206-135-90.serveousercontent.com/?serveo-skip-browser-warning=true",
+  "active_provider": "serveo",
   "tiers": [
     {
       "provider": "ngrok",
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://ecba6e884034a304-196-206-135-90.serveousercontent.com",
+      "url": "https://98506e358ef692c6-196-206-135-90.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://early-cycles-bake.loca.lt",
+      "url": "https://wet-rivers-move.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
       "url": "https://byenm-196-206-135-90.run.pinggy-free.link",
-      "state": "OK"
+      "state": "DEGRADED:UNREACHABLE"
     }
   ],
-  "updated": "2026-12-16T19:40:04Z"
+  "updated": "2026-12-16T20:39:01Z"
 }
