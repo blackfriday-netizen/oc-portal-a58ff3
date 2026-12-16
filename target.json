@@ -1,5 +1,5 @@
 {
-  "target": "https://gnumy-196-206-135-90.run.pinggy-free.link",
+  "target": "https://byenm-196-206-135-90.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://6028b6a6322179b1-196-206-135-90.serveousercontent.com",
+      "url": "https://ecba6e884034a304-196-206-135-90.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://curvy-icons-give.loca.lt",
-      "state": "DEGRADED:DEAD:502"
+      "url": "https://early-cycles-bake.loca.lt",
+      "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://gnumy-196-206-135-90.run.pinggy-free.link",
+      "url": "https://byenm-196-206-135-90.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-16T19:15:49Z"
+  "updated": "2026-12-16T19:39:54Z"
 }
