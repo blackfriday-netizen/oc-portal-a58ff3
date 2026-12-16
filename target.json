@@ -1,5 +1,5 @@
 {
-  "target": "https://jzlti-196-206-135-90.run.pinggy-free.link",
+  "target": "https://jqscv-196-206-135-90.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://ba2f9cbeb5995485-196-206-135-90.serveousercontent.com",
+      "url": "https://7324a25eb79e3cfb-196-206-135-90.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
       "url": "https://ninety-oranges-turn.loca.lt",
-      "state": "OK"
+      "state": "DEGRADED:DEAD:502"
     },
     {
       "provider": "pinggy",
-      "url": "https://jzlti-196-206-135-90.run.pinggy-free.link",
+      "url": "https://jqscv-196-206-135-90.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-16T12:26:13Z"
+  "updated": "2026-12-16T13:27:16Z"
 }
