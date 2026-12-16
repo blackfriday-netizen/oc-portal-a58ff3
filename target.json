@@ -1,5 +1,5 @@
 {
-  "target": "https://rvcdk-196-206-135-90.run.pinggy-free.link",
+  "target": "https://zqjdh-196-206-135-90.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "provider": "serveo",
-      "url": "https://f9986e5ea2f0f2fa-196-206-135-90.serveousercontent.com",
+      "url": "https://a660c810cc84283b-196-206-135-90.serveousercontent.com",
       "state": "OK"
     },
     {
@@ -19,9 +19,9 @@
     },
     {
       "provider": "pinggy",
-      "url": "https://rvcdk-196-206-135-90.run.pinggy-free.link",
+      "url": "https://zqjdh-196-206-135-90.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-16T18:38:48Z"
+  "updated": "2026-12-16T18:49:20Z"
 }
