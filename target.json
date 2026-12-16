@@ -1,6 +1,6 @@
 {
-  "target": "https://6f8848658fb7a5d2-41-249-8-89.serveousercontent.com/?serveo-skip-browser-warning=true",
-  "active_provider": "serveo",
+  "target": "https://jssol-196-206-135-90.run.pinggy-free.link",
+  "active_provider": "pinggy",
   "tiers": [
     {
       "provider": "ngrok",
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://6f8848658fb7a5d2-41-249-8-89.serveousercontent.com",
+      "url": "https://8ee5259721536146-196-206-135-90.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
       "url": "https://great-impalas-cough.loca.lt",
-      "state": "DEGRADED:UNREACHABLE"
+      "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://jlolh-41-249-8-89.run.pinggy-free.link",
-      "state": "DEGRADED:UNREACHABLE"
+      "url": "https://jssol-196-206-135-90.run.pinggy-free.link",
+      "state": "OK"
     }
   ],
-  "updated": "2026-12-16T09:25:31Z"
+  "updated": "2026-12-16T09:26:37Z"
 }
