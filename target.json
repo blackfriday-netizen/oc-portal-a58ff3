@@ -1,6 +1,6 @@
 {
-  "target": "https://korqx-196-206-135-90.run.pinggy-free.link",
-  "active_provider": "pinggy",
+  "target": "https://879b8742ec38e5c6-196-206-135-90.serveousercontent.com/?serveo-skip-browser-warning=true",
+  "active_provider": "serveo",
   "tiers": [
     {
       "provider": "ngrok",
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://6c81c93fa9125d33-196-206-135-90.serveousercontent.com",
+      "url": "https://879b8742ec38e5c6-196-206-135-90.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://fine-eagles-love.loca.lt",
+      "url": "https://cuddly-flies-draw.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
       "url": "https://korqx-196-206-135-90.run.pinggy-free.link",
-      "state": "OK"
+      "state": "DEGRADED:UNREACHABLE"
     }
   ],
-  "updated": "2026-12-16T15:14:09Z"
+  "updated": "2026-12-16T15:37:03Z"
 }
