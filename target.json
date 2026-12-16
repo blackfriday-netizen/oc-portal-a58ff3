@@ -1,6 +1,6 @@
 {
-  "target": "https://jlolh-41-249-8-89.run.pinggy-free.link",
-  "active_provider": "pinggy",
+  "target": "https://6f8848658fb7a5d2-41-249-8-89.serveousercontent.com/?serveo-skip-browser-warning=true",
+  "active_provider": "serveo",
   "tiers": [
     {
       "provider": "ngrok",
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://09f7b5fc5c896a08-41-249-8-89.serveousercontent.com",
+      "url": "https://6f8848658fb7a5d2-41-249-8-89.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://bumpy-lines-create.loca.lt",
-      "state": "OK"
+      "url": "https://great-impalas-cough.loca.lt",
+      "state": "DEGRADED:UNREACHABLE"
     },
     {
       "provider": "pinggy",
       "url": "https://jlolh-41-249-8-89.run.pinggy-free.link",
-      "state": "OK"
+      "state": "DEGRADED:UNREACHABLE"
     }
   ],
-  "updated": "2026-12-16T08:45:17Z"
+  "updated": "2026-12-16T09:25:26Z"
 }
