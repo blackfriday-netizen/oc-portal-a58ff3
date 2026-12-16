@@ -1,5 +1,5 @@
 {
-  "target": "https://oolnz-41-249-8-89.run.pinggy-free.link",
+  "target": "https://rnlmi-41-249-8-89.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://8ef5be0bc9b7b242-41-249-8-89.serveousercontent.com",
+      "url": "https://03419983a428ced4-41-249-8-89.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://early-impalas-fry.loca.lt",
+      "url": "https://evil-poets-join.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://oolnz-41-249-8-89.run.pinggy-free.link",
+      "url": "https://rnlmi-41-249-8-89.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-16T00:44:08Z"
+  "updated": "2026-12-16T01:44:55Z"
 }
