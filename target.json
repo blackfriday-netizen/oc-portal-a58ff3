@@ -1,5 +1,5 @@
 {
-  "target": "https://awydg-41-249-8-89.run.pinggy-free.link",
+  "target": "https://vgdhb-41-249-8-89.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://b1faeda699e6f349-41-249-8-89.serveousercontent.com",
+      "url": "https://be0275a48396a489-41-249-8-89.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://famous-ideas-refuse.loca.lt",
+      "url": "https://hip-eggs-dress.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://awydg-41-249-8-89.run.pinggy-free.link",
+      "url": "https://vgdhb-41-249-8-89.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-16T03:44:57Z"
+  "updated": "2026-12-16T04:45:19Z"
 }
