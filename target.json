@@ -1,6 +1,6 @@
 {
-  "target": "https://odd-singers-fix.loca.lt",
-  "active_provider": "localtunnel",
+  "target": "https://cd9018a8171587e2-196-206-135-90.serveousercontent.com/?serveo-skip-browser-warning=true",
+  "active_provider": "serveo",
   "tiers": [
     {
       "provider": "ngrok",
@@ -9,12 +9,12 @@
     },
     {
       "provider": "serveo",
-      "url": "https://9b760f1bf832754a-149-22-86-12.serveousercontent.com",
-      "state": "DEGRADED:UNREACHABLE"
+      "url": "https://cd9018a8171587e2-196-206-135-90.serveousercontent.com",
+      "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://odd-singers-fix.loca.lt",
+      "url": "https://floppy-socks-win.loca.lt",
       "state": "OK"
     },
     {
@@ -23,5 +23,5 @@
       "state": "DEGRADED:UNREACHABLE"
     }
   ],
-  "updated": "2026-12-16T20:54:02Z"
+  "updated": "2026-12-16T21:02:20Z"
 }
