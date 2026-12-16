@@ -1,27 +1,27 @@
 {
-  "target": "https://rgcuq-149-22-86-12.run.pinggy-free.link",
-  "active_provider": "pinggy",
+  "target": "https://odd-singers-fix.loca.lt",
+  "active_provider": "localtunnel",
   "tiers": [
     {
       "provider": "ngrok",
       "url": "https://dish-tannery-endowment.ngrok-free.dev",
-      "state": "DEGRADED:BLOCKED:ERR_NGROK_725"
+      "state": "DEGRADED:UNREACHABLE"
     },
     {
       "provider": "serveo",
       "url": "https://9b760f1bf832754a-149-22-86-12.serveousercontent.com",
-      "state": "OK"
+      "state": "DEGRADED:UNREACHABLE"
     },
     {
       "provider": "localtunnel",
-      "url": "https://kind-flies-exist.loca.lt",
+      "url": "https://odd-singers-fix.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
       "url": "https://rgcuq-149-22-86-12.run.pinggy-free.link",
-      "state": "OK"
+      "state": "DEGRADED:UNREACHABLE"
     }
   ],
-  "updated": "2026-12-16T20:48:48Z"
+  "updated": "2026-12-16T20:54:02Z"
 }
