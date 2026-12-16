@@ -1,5 +1,5 @@
 {
-  "target": "https://jssol-196-206-135-90.run.pinggy-free.link",
+  "target": "https://gyqrx-196-206-135-90.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://8ee5259721536146-196-206-135-90.serveousercontent.com",
+      "url": "https://f2cb70bdc017aad5-196-206-135-90.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://great-impalas-cough.loca.lt",
+      "url": "https://full-times-double.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://jssol-196-206-135-90.run.pinggy-free.link",
+      "url": "https://gyqrx-196-206-135-90.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-16T09:26:42Z"
+  "updated": "2026-12-16T10:25:53Z"
 }
