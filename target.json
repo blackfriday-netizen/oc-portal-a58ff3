@@ -1,27 +1,27 @@
 {
-  "target": "https://xqlxy-196-206-135-90.run.pinggy-free.link",
+  "target": "https://rgcuq-149-22-86-12.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
       "provider": "ngrok",
       "url": "https://dish-tannery-endowment.ngrok-free.dev",
-      "state": "DEGRADED:UNREACHABLE"
+      "state": "DEGRADED:BLOCKED:ERR_NGROK_725"
     },
     {
       "provider": "serveo",
-      "url": "https://98506e358ef692c6-196-206-135-90.serveousercontent.com",
+      "url": "https://9b760f1bf832754a-149-22-86-12.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://some-pants-slide.loca.lt",
+      "url": "https://kind-flies-exist.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://xqlxy-196-206-135-90.run.pinggy-free.link",
+      "url": "https://rgcuq-149-22-86-12.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-16T20:43:09Z"
+  "updated": "2026-12-16T20:48:42Z"
 }
