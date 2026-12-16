@@ -1,6 +1,6 @@
 {
-  "target": "https://98506e358ef692c6-196-206-135-90.serveousercontent.com/?serveo-skip-browser-warning=true",
-  "active_provider": "serveo",
+  "target": "https://xqlxy-196-206-135-90.run.pinggy-free.link",
+  "active_provider": "pinggy",
   "tiers": [
     {
       "provider": "ngrok",
@@ -14,14 +14,14 @@
     },
     {
       "provider": "localtunnel",
-      "url": "https://wet-rivers-move.loca.lt",
+      "url": "https://some-pants-slide.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://byenm-196-206-135-90.run.pinggy-free.link",
-      "state": "DEGRADED:UNREACHABLE"
+      "url": "https://xqlxy-196-206-135-90.run.pinggy-free.link",
+      "state": "OK"
     }
   ],
-  "updated": "2026-12-16T20:39:01Z"
+  "updated": "2026-12-16T20:42:55Z"
 }
