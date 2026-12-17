@@ -5,17 +5,17 @@
     {
       "provider": "ngrok",
       "url": "https://dish-tannery-endowment.ngrok-free.dev",
-      "state": "DEGRADED:BLOCKED:ERR_NGROK_725"
+      "state": "DEGRADED:UNREACHABLE"
     },
     {
       "provider": "serveo",
-      "url": "https://08edfe37b87805b3-196-206-135-90.serveousercontent.com",
+      "url": "https://8dab9305ef9f17e6-196-206-135-90.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://eager-bikes-bake.loca.lt",
-      "state": "DEGRADED:DEAD:503"
+      "url": "https://strong-things-eat.loca.lt",
+      "state": "OK"
     },
     {
       "provider": "pinggy",
@@ -23,5 +23,5 @@
       "state": "OK"
     }
   ],
-  "updated": "2026-12-17T06:46:22Z"
+  "updated": "2026-12-17T07:01:28Z"
 }
