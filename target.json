@@ -1,5 +1,5 @@
 {
-  "target": "https://eoswi-196-206-135-90.run.pinggy-free.link",
+  "target": "https://kmwnb-196-206-135-90.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://743a22b481b9d269-196-206-135-90.serveousercontent.com",
+      "url": "https://d99b1671479295f8-196-206-135-90.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://tender-rocks-cheer.loca.lt",
+      "url": "https://cute-bears-film.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://eoswi-196-206-135-90.run.pinggy-free.link",
+      "url": "https://kmwnb-196-206-135-90.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-17T05:08:27Z"
+  "updated": "2026-12-17T06:08:09Z"
 }
