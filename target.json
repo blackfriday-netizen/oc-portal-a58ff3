@@ -1,27 +1,27 @@
 {
-  "target": "https://ooaaa-196-206-135-90.run.pinggy-free.link",
+  "target": "https://dequn-196-206-135-90.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
       "provider": "ngrok",
       "url": "https://dish-tannery-endowment.ngrok-free.dev",
-      "state": "DEGRADED:UNREACHABLE"
+      "state": "DEGRADED:BLOCKED:ERR_NGROK_725"
     },
     {
       "provider": "serveo",
-      "url": "https://020bbec6aad754fc-196-206-135-90.serveousercontent.com",
+      "url": "https://73ba5a5fd3b2a773-196-206-135-90.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://clean-crews-float.loca.lt",
+      "url": "https://brown-news-attend.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://ooaaa-196-206-135-90.run.pinggy-free.link",
+      "url": "https://dequn-196-206-135-90.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-17T00:07:35Z"
+  "updated": "2026-12-17T01:08:05Z"
 }
