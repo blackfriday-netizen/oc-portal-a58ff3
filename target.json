@@ -1,5 +1,5 @@
 {
-  "target": "https://tigam-41-248-185-167.run.pinggy-free.link",
+  "target": "https://uohlb-41-248-185-167.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://cb219093b2f575b6-213-177-229-169.serveousercontent.com",
-      "state": "DEGRADED:DEAD:502"
+      "url": "https://3c6aa6281c51a26f-41-248-185-167.serveousercontent.com",
+      "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://upset-radios-call.loca.lt",
+      "url": "https://gentle-cougars-retire.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://tigam-41-248-185-167.run.pinggy-free.link",
+      "url": "https://uohlb-41-248-185-167.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-17T15:43:32Z"
+  "updated": "2026-12-17T16:50:06Z"
 }
