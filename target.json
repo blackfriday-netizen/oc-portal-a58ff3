@@ -1,5 +1,5 @@
 {
-  "target": "https://rgzdg-41-248-185-167.run.pinggy-free.link",
+  "target": "https://tigam-41-248-185-167.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://db9871bf43c37db5-41-248-185-167.serveousercontent.com",
-      "state": "OK"
+      "url": "https://cb219093b2f575b6-213-177-229-169.serveousercontent.com",
+      "state": "DEGRADED:DEAD:502"
     },
     {
       "provider": "localtunnel",
-      "url": "https://lemon-spoons-hope.loca.lt",
+      "url": "https://upset-radios-call.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://rgzdg-41-248-185-167.run.pinggy-free.link",
+      "url": "https://tigam-41-248-185-167.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-17T15:12:10Z"
+  "updated": "2026-12-17T15:43:27Z"
 }
