@@ -1,5 +1,5 @@
 {
-  "target": "https://jrgwb-105-155-123-206.run.pinggy-free.link",
+  "target": "https://mhuec-196-81-211-222.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://f214d5e2b6ced9b8-105-155-123-206.serveousercontent.com",
+      "url": "https://49089f17a2ccc150-196-81-211-222.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://calm-loops-dream.loca.lt",
+      "url": "https://dull-showers-teach.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://jrgwb-105-155-123-206.run.pinggy-free.link",
+      "url": "https://mhuec-196-81-211-222.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-17T09:26:11Z"
+  "updated": "2026-12-17T09:32:58Z"
 }
