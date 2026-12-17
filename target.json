@@ -1,5 +1,5 @@
 {
-  "target": "https://kpenp-196-206-135-90.run.pinggy-free.link",
+  "target": "https://zemmh-196-206-135-90.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://4ea43afbd5a71878-196-206-135-90.serveousercontent.com",
+      "url": "https://2ae206d144bc1709-196-206-135-90.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://fluffy-coats-own.loca.lt",
+      "url": "https://wise-poems-hammer.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://kpenp-196-206-135-90.run.pinggy-free.link",
+      "url": "https://zemmh-196-206-135-90.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-17T02:07:45Z"
+  "updated": "2026-12-17T03:07:47Z"
 }
