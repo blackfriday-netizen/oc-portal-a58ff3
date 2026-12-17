@@ -9,13 +9,13 @@
     },
     {
       "provider": "serveo",
-      "url": "https://9e5ae4bd8d962b9e-196-206-135-90.serveousercontent.com",
+      "url": "https://08edfe37b87805b3-196-206-135-90.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://rare-brooms-kiss.loca.lt",
-      "state": "OK"
+      "url": "https://eager-bikes-bake.loca.lt",
+      "state": "DEGRADED:DEAD:503"
     },
     {
       "provider": "pinggy",
@@ -23,5 +23,5 @@
       "state": "OK"
     }
   ],
-  "updated": "2026-12-17T06:39:09Z"
+  "updated": "2026-12-17T06:45:27Z"
 }
