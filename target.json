@@ -1,5 +1,5 @@
 {
-  "target": "https://rdlgs-41-248-185-167.run.pinggy-free.link",
+  "target": "https://mrlng-41-248-185-167.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://a9689309866976fa-41-248-185-167.serveousercontent.com",
+      "url": "https://ca832cefa0e40244-41-248-185-167.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://smart-geese-buy.loca.lt",
+      "url": "https://chubby-dancers-itch.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://rdlgs-41-248-185-167.run.pinggy-free.link",
+      "url": "https://mrlng-41-248-185-167.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-17T18:21:32Z"
+  "updated": "2026-12-17T19:28:48Z"
 }
