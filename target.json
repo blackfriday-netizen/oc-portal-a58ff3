@@ -1,5 +1,5 @@
 {
-  "target": "https://mhuec-196-81-211-222.run.pinggy-free.link",
+  "target": "https://tqfhm-196-81-211-222.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://49089f17a2ccc150-196-81-211-222.serveousercontent.com",
+      "url": "https://c679c1677e93309c-196-81-211-222.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://dull-showers-teach.loca.lt",
+      "url": "https://silent-socks-shout.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://mhuec-196-81-211-222.run.pinggy-free.link",
+      "url": "https://tqfhm-196-81-211-222.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-17T09:33:03Z"
+  "updated": "2026-12-17T10:33:17Z"
 }
