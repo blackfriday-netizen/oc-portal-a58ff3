@@ -1,5 +1,5 @@
 {
-  "target": "https://rkqkj-196-206-135-90.run.pinggy-free.link",
+  "target": "https://ooaaa-196-206-135-90.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://14c34c8d31abd5d6-196-206-135-90.serveousercontent.com",
+      "url": "https://020bbec6aad754fc-196-206-135-90.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://floppy-socks-win.loca.lt",
+      "url": "https://clean-crews-float.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://rkqkj-196-206-135-90.run.pinggy-free.link",
+      "url": "https://ooaaa-196-206-135-90.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-16T23:07:22Z"
+  "updated": "2026-12-17T00:07:30Z"
 }
