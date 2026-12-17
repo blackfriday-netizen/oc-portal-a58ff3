@@ -1,5 +1,5 @@
 {
-  "target": "https://xfmgy-41-248-185-167.run.pinggy-free.link",
+  "target": "https://vhdia-41-248-185-167.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://653506146ef304bb-41-248-185-167.serveousercontent.com",
+      "url": "https://9f2d34315794cc89-41-248-185-167.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://huge-vans-hear.loca.lt",
+      "url": "https://sixty-rockets-jog.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://xfmgy-41-248-185-167.run.pinggy-free.link",
+      "url": "https://vhdia-41-248-185-167.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-17T22:29:26Z"
+  "updated": "2026-12-17T23:29:30Z"
 }
