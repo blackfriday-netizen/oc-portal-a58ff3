@@ -1,5 +1,5 @@
 {
-  "target": "https://kmwnb-196-206-135-90.run.pinggy-free.link",
+  "target": "https://pebur-196-206-135-90.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://d99b1671479295f8-196-206-135-90.serveousercontent.com",
+      "url": "https://9e5ae4bd8d962b9e-196-206-135-90.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://cute-bears-film.loca.lt",
+      "url": "https://rare-brooms-kiss.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://kmwnb-196-206-135-90.run.pinggy-free.link",
+      "url": "https://pebur-196-206-135-90.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-17T06:08:21Z"
+  "updated": "2026-12-17T06:39:09Z"
 }
