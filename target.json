@@ -1,5 +1,5 @@
 {
-  "target": "https://xwbrv-196-81-211-222.run.pinggy-free.link",
+  "target": "https://qpxhl-196-81-211-222.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://049fbe836165e7b0-196-81-211-222.serveousercontent.com",
+      "url": "https://9736c5471499a472-196-81-211-222.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://thin-boxes-open.loca.lt",
+      "url": "https://tender-clowns-yawn.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://xwbrv-196-81-211-222.run.pinggy-free.link",
+      "url": "https://qpxhl-196-81-211-222.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-17T11:33:25Z"
+  "updated": "2026-12-17T12:34:04Z"
 }
