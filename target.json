@@ -1,5 +1,5 @@
 {
-  "target": "https://ltnwi-41-248-185-167.run.pinggy-free.link",
+  "target": "https://xfmgy-41-248-185-167.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://b3b8b11b01cf2ca0-41-248-185-167.serveousercontent.com",
+      "url": "https://653506146ef304bb-41-248-185-167.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://salty-places-stick.loca.lt",
+      "url": "https://huge-vans-hear.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://ltnwi-41-248-185-167.run.pinggy-free.link",
+      "url": "https://xfmgy-41-248-185-167.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-17T21:28:50Z"
+  "updated": "2026-12-17T22:29:21Z"
 }
