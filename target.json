@@ -1,5 +1,5 @@
 {
-  "target": "https://rjjbr-41-248-185-167.run.pinggy-free.link",
+  "target": "https://xiujq-41-248-185-167.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://99c6865bf5006258-41-248-185-167.serveousercontent.com",
+      "url": "https://983d45d1d4344993-41-248-185-167.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://silly-clocks-invent.loca.lt",
+      "url": "https://fifty-rice-fix.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://rjjbr-41-248-185-167.run.pinggy-free.link",
+      "url": "https://xiujq-41-248-185-167.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-18T05:30:12Z"
+  "updated": "2026-12-18T06:30:40Z"
 }
