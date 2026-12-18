@@ -1,5 +1,5 @@
 {
-  "target": "https://liwkd-41-248-185-167.run.pinggy-free.link",
+  "target": "https://gfgle-41-248-185-167.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://81ae3531faa1e62f-41-248-185-167.serveousercontent.com",
+      "url": "https://eb087fea2f0d2ced-41-248-185-167.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://silver-crews-add.loca.lt",
+      "url": "https://vast-pots-say.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://liwkd-41-248-185-167.run.pinggy-free.link",
+      "url": "https://gfgle-41-248-185-167.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-18T11:31:20Z"
+  "updated": "2026-12-18T12:30:56Z"
 }
