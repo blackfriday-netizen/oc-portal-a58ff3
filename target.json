@@ -1,5 +1,5 @@
 {
-  "target": "https://tndba-41-248-185-167.run.pinggy-free.link",
+  "target": "https://liwkd-41-248-185-167.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://6dbb756cd6933e38-41-248-185-167.serveousercontent.com",
+      "url": "https://81ae3531faa1e62f-41-248-185-167.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://sad-crabs-read.loca.lt",
+      "url": "https://silver-crews-add.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://tndba-41-248-185-167.run.pinggy-free.link",
+      "url": "https://liwkd-41-248-185-167.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-18T10:30:41Z"
+  "updated": "2026-12-18T11:31:15Z"
 }
