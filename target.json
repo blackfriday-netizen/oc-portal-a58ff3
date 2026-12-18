@@ -1,5 +1,5 @@
 {
-  "target": "https://ahwwj-105-158-149-79.run.pinggy-free.link",
+  "target": "https://viejw-105-158-149-79.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://869b2708798d940d-105-158-149-79.serveousercontent.com",
+      "url": "https://7cf0fd7006f73e59-105-158-149-79.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://slimy-kids-yawn.loca.lt",
+      "url": "https://cool-teeth-move.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://ahwwj-105-158-149-79.run.pinggy-free.link",
+      "url": "https://viejw-105-158-149-79.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-18T15:12:04Z"
+  "updated": "2026-12-18T16:12:09Z"
 }
