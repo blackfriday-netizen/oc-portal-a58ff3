@@ -1,5 +1,5 @@
 {
-  "target": "https://rvpul-41-248-185-167.run.pinggy-free.link",
+  "target": "https://pdihy-41-248-185-167.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "provider": "serveo",
-      "url": "https://859625d626ae7078-41-248-185-167.serveousercontent.com",
+      "url": "https://3319009dda5e0771-41-248-185-167.serveousercontent.com",
       "state": "OK"
     },
     {
@@ -19,9 +19,9 @@
     },
     {
       "provider": "pinggy",
-      "url": "https://rvpul-41-248-185-167.run.pinggy-free.link",
+      "url": "https://pdihy-41-248-185-167.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-18T08:30:24Z"
+  "updated": "2026-12-18T09:30:47Z"
 }
