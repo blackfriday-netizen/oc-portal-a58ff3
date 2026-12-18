@@ -1,5 +1,5 @@
 {
-  "target": "https://pdihy-41-248-185-167.run.pinggy-free.link",
+  "target": "https://tndba-41-248-185-167.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://3319009dda5e0771-41-248-185-167.serveousercontent.com",
+      "url": "https://6dbb756cd6933e38-41-248-185-167.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://open-bats-obey.loca.lt",
+      "url": "https://sad-crabs-read.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://pdihy-41-248-185-167.run.pinggy-free.link",
+      "url": "https://tndba-41-248-185-167.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-18T09:30:52Z"
+  "updated": "2026-12-18T10:30:36Z"
 }
