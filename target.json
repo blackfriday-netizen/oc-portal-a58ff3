@@ -1,5 +1,5 @@
 {
-  "target": "https://ubnkc-41-248-185-167.run.pinggy-free.link",
+  "target": "https://rjjbr-41-248-185-167.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://cf79d564521ecd25-41-248-185-167.serveousercontent.com",
+      "url": "https://99c6865bf5006258-41-248-185-167.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://fresh-chefs-try.loca.lt",
+      "url": "https://silly-clocks-invent.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://ubnkc-41-248-185-167.run.pinggy-free.link",
+      "url": "https://rjjbr-41-248-185-167.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-18T04:30:25Z"
+  "updated": "2026-12-18T05:30:08Z"
 }
