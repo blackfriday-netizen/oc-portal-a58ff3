@@ -1,5 +1,5 @@
 {
-  "target": "https://vhdia-41-248-185-167.run.pinggy-free.link",
+  "target": "https://vfqjf-41-248-185-167.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,19 +9,19 @@
     },
     {
       "provider": "serveo",
-      "url": "https://9f2d34315794cc89-41-248-185-167.serveousercontent.com",
+      "url": "https://b34521e049ea9b63-41-248-185-167.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
-      "url": "https://sixty-rockets-jog.loca.lt",
+      "url": "https://fast-trees-lick.loca.lt",
       "state": "OK"
     },
     {
       "provider": "pinggy",
-      "url": "https://vhdia-41-248-185-167.run.pinggy-free.link",
+      "url": "https://vfqjf-41-248-185-167.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-17T23:29:35Z"
+  "updated": "2026-12-18T00:29:13Z"
 }
