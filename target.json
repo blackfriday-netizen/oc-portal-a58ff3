@@ -1,5 +1,5 @@
 {
-  "target": "https://ptlos-105-157-9-95.run.pinggy-free.link",
+  "target": "https://xfiqe-105-157-9-95.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "provider": "serveo",
-      "url": "https://e064d2b7c0c1e597-105-157-9-95.serveousercontent.com",
+      "url": "https://000b1aace1ccf795-105-157-9-95.serveousercontent.com",
       "state": "OK"
     },
     {
@@ -19,9 +19,9 @@
     },
     {
       "provider": "pinggy",
-      "url": "https://ptlos-105-157-9-95.run.pinggy-free.link",
+      "url": "https://xfiqe-105-157-9-95.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-19T20:05:54Z"
+  "updated": "2026-12-19T21:07:02Z"
 }
