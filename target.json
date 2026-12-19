@@ -1,5 +1,5 @@
 {
-  "target": "https://onueg-105-158-149-79.run.pinggy-free.link",
+  "target": "https://cmsxf-105-158-149-79.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "provider": "serveo",
-      "url": "https://dbfc45460da76bb6-105-158-149-79.serveousercontent.com",
+      "url": "https://71a516df13464818-105-158-149-79.serveousercontent.com",
       "state": "OK"
     },
     {
@@ -19,9 +19,9 @@
     },
     {
       "provider": "pinggy",
-      "url": "https://onueg-105-158-149-79.run.pinggy-free.link",
+      "url": "https://cmsxf-105-158-149-79.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-19T04:15:11Z"
+  "updated": "2026-12-19T05:15:21Z"
 }
