@@ -1,5 +1,5 @@
 {
-  "target": "https://vmglf-105-158-149-79.run.pinggy-free.link",
+  "target": "https://pnhfs-105-158-149-79.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,8 +9,8 @@
     },
     {
       "provider": "serveo",
-      "url": "https://764bf2f72bc741c0-105-158-149-79.serveousercontent.com",
-      "state": "OK"
+      "url": "https://45bc41d806224ad4-105-158-149-79.serveousercontent.com",
+      "state": "DEGRADED:DEAD:502"
     },
     {
       "provider": "localtunnel",
@@ -19,9 +19,9 @@
     },
     {
       "provider": "pinggy",
-      "url": "https://vmglf-105-158-149-79.run.pinggy-free.link",
+      "url": "https://pnhfs-105-158-149-79.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-19T12:50:07Z"
+  "updated": "2026-12-19T13:49:58Z"
 }
