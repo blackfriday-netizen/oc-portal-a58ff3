@@ -1,5 +1,5 @@
 {
-  "target": "https://otqij-105-158-149-79.run.pinggy-free.link",
+  "target": "https://uwhhv-105-158-149-79.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -15,13 +15,13 @@
     {
       "provider": "localtunnel",
       "url": "https://light-emus-reply.loca.lt",
-      "state": "DEGRADED:DEAD:503"
+      "state": "DEGRADED:UNREACHABLE"
     },
     {
       "provider": "pinggy",
-      "url": "https://otqij-105-158-149-79.run.pinggy-free.link",
+      "url": "https://uwhhv-105-158-149-79.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-19T14:50:25Z"
+  "updated": "2026-12-19T14:53:54Z"
 }
