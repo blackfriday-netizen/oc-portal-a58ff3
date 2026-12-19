@@ -1,5 +1,5 @@
 {
-  "target": "https://bpxls-105-157-9-95.run.pinggy-free.link",
+  "target": "https://hemce-141-255-162-204.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "provider": "serveo",
-      "url": "https://a6edb5ba867454ae-105-157-9-95.serveousercontent.com",
+      "url": "https://b64b005da5be2637-141-255-162-204.serveousercontent.com",
       "state": "OK"
     },
     {
@@ -19,9 +19,9 @@
     },
     {
       "provider": "pinggy",
-      "url": "https://bpxls-105-157-9-95.run.pinggy-free.link",
+      "url": "https://hemce-141-255-162-204.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-19T16:13:06Z"
+  "updated": "2026-12-19T16:58:08Z"
 }
