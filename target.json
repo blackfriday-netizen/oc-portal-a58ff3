@@ -1,15 +1,15 @@
 {
-  "target": "https://hemce-141-255-162-204.run.pinggy-free.link",
-  "active_provider": "pinggy",
+  "target": "https://dc00c2762f09814a-141-255-162-203.serveousercontent.com/?serveo-skip-browser-warning=true",
+  "active_provider": "serveo",
   "tiers": [
     {
       "provider": "ngrok",
       "url": "https://dish-tannery-endowment.ngrok-free.dev",
-      "state": "DEGRADED:BLOCKED:ERR_NGROK_725"
+      "state": "DEGRADED:UNREACHABLE"
     },
     {
       "provider": "serveo",
-      "url": "https://b64b005da5be2637-141-255-162-204.serveousercontent.com",
+      "url": "https://dc00c2762f09814a-141-255-162-203.serveousercontent.com",
       "state": "OK"
     },
     {
@@ -20,8 +20,8 @@
     {
       "provider": "pinggy",
       "url": "https://hemce-141-255-162-204.run.pinggy-free.link",
-      "state": "OK"
+      "state": "DEGRADED:UNREACHABLE"
     }
   ],
-  "updated": "2026-12-19T16:58:13Z"
+  "updated": "2026-12-19T17:02:47Z"
 }
