@@ -1,5 +1,5 @@
 {
-  "target": "https://cmsxf-105-158-149-79.run.pinggy-free.link",
+  "target": "https://ympnp-105-158-149-79.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "provider": "serveo",
-      "url": "https://71a516df13464818-105-158-149-79.serveousercontent.com",
+      "url": "https://eee6dd92d4d973fd-105-158-149-79.serveousercontent.com",
       "state": "OK"
     },
     {
@@ -19,9 +19,9 @@
     },
     {
       "provider": "pinggy",
-      "url": "https://cmsxf-105-158-149-79.run.pinggy-free.link",
+      "url": "https://ympnp-105-158-149-79.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-19T05:15:25Z"
+  "updated": "2026-12-19T06:14:36Z"
 }
