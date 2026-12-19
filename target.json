@@ -1,6 +1,6 @@
 {
-  "target": "https://dc00c2762f09814a-141-255-162-203.serveousercontent.com/?serveo-skip-browser-warning=true",
-  "active_provider": "serveo",
+  "target": "https://qzgje-105-157-9-95.run.pinggy-free.link",
+  "active_provider": "pinggy",
   "tiers": [
     {
       "provider": "ngrok",
@@ -9,8 +9,8 @@
     },
     {
       "provider": "serveo",
-      "url": "https://dc00c2762f09814a-141-255-162-203.serveousercontent.com",
-      "state": "OK"
+      "url": "https://44cc3d50f60f58e1-141-255-162-203.serveousercontent.com",
+      "state": "DEGRADED:UNREACHABLE"
     },
     {
       "provider": "localtunnel",
@@ -19,9 +19,9 @@
     },
     {
       "provider": "pinggy",
-      "url": "https://hemce-141-255-162-204.run.pinggy-free.link",
-      "state": "DEGRADED:UNREACHABLE"
+      "url": "https://qzgje-105-157-9-95.run.pinggy-free.link",
+      "state": "OK"
     }
   ],
-  "updated": "2026-12-19T17:02:47Z"
+  "updated": "2026-12-19T17:05:22Z"
 }
