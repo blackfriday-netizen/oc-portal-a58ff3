@@ -1,5 +1,5 @@
 {
-  "target": "https://ympnp-105-158-149-79.run.pinggy-free.link",
+  "target": "https://dcyul-105-158-149-79.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "provider": "serveo",
-      "url": "https://eee6dd92d4d973fd-105-158-149-79.serveousercontent.com",
+      "url": "https://7298956b36e4491a-105-158-149-79.serveousercontent.com",
       "state": "OK"
     },
     {
@@ -19,9 +19,9 @@
     },
     {
       "provider": "pinggy",
-      "url": "https://ympnp-105-158-149-79.run.pinggy-free.link",
+      "url": "https://dcyul-105-158-149-79.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-19T06:14:40Z"
+  "updated": "2026-12-19T06:49:33Z"
 }
