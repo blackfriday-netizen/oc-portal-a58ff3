@@ -1,5 +1,5 @@
 {
-  "target": "https://reubc-105-158-149-79.run.pinggy-free.link",
+  "target": "https://ivfha-105-158-149-79.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "provider": "serveo",
-      "url": "https://92959efe6dbce406-105-158-149-79.serveousercontent.com",
+      "url": "https://913fc42e878968af-105-158-149-79.serveousercontent.com",
       "state": "OK"
     },
     {
@@ -19,9 +19,9 @@
     },
     {
       "provider": "pinggy",
-      "url": "https://reubc-105-158-149-79.run.pinggy-free.link",
+      "url": "https://ivfha-105-158-149-79.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-19T09:49:54Z"
+  "updated": "2026-12-19T10:49:13Z"
 }
