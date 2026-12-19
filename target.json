@@ -1,27 +1,27 @@
 {
-  "target": "https://uwhhv-105-158-149-79.run.pinggy-free.link",
+  "target": "https://uzerr-105-157-9-95.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
       "provider": "ngrok",
       "url": "https://dish-tannery-endowment.ngrok-free.dev",
-      "state": "DEGRADED:BLOCKED:ERR_NGROK_725"
+      "state": "DEGRADED:UNREACHABLE"
     },
     {
       "provider": "serveo",
-      "url": "https://927371bbb7e97945-105-158-149-79.serveousercontent.com",
+      "url": "https://c6a727d3cd1f03ba-105-157-9-95.serveousercontent.com",
       "state": "OK"
     },
     {
       "provider": "localtunnel",
       "url": "https://light-emus-reply.loca.lt",
-      "state": "DEGRADED:UNREACHABLE"
+      "state": "DEGRADED:DEAD:503"
     },
     {
       "provider": "pinggy",
-      "url": "https://uwhhv-105-158-149-79.run.pinggy-free.link",
+      "url": "https://uzerr-105-157-9-95.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-19T14:53:59Z"
+  "updated": "2026-12-19T15:12:44Z"
 }
