@@ -1,5 +1,5 @@
 {
-  "target": "https://liecy-105-157-105-121.run.pinggy-free.link",
+  "target": "https://doenf-105-157-105-121.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "provider": "serveo",
-      "url": "https://23ac8c4d7a4ec54b-105-157-105-121.serveousercontent.com",
+      "url": "https://5d91851f9ee601e4-105-157-105-121.serveousercontent.com",
       "state": "OK"
     },
     {
@@ -19,9 +19,9 @@
     },
     {
       "provider": "pinggy",
-      "url": "https://liecy-105-157-105-121.run.pinggy-free.link",
+      "url": "https://doenf-105-157-105-121.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-20T20:14:33Z"
+  "updated": "2026-12-20T21:14:06Z"
 }
