@@ -1,5 +1,5 @@
 {
-  "target": "https://ubvej-105-157-9-95.run.pinggy-free.link",
+  "target": "https://knjjm-105-157-9-95.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "provider": "serveo",
-      "url": "https://065c4011eb22211a-105-157-9-95.serveousercontent.com",
+      "url": "https://e9bb0928c2eb5ccf-105-157-9-95.serveousercontent.com",
       "state": "OK"
     },
     {
@@ -19,9 +19,9 @@
     },
     {
       "provider": "pinggy",
-      "url": "https://ubvej-105-157-9-95.run.pinggy-free.link",
+      "url": "https://knjjm-105-157-9-95.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-20T12:49:24Z"
+  "updated": "2026-12-20T13:49:48Z"
 }
