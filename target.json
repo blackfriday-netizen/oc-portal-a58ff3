@@ -1,5 +1,5 @@
 {
-  "target": "https://rbtmp-105-157-9-95.run.pinggy-free.link",
+  "target": "https://acogo-105-157-9-95.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "provider": "serveo",
-      "url": "https://c3061cfb355b40ab-105-157-9-95.serveousercontent.com",
+      "url": "https://0e5acbdf2800a0f8-105-157-9-95.serveousercontent.com",
       "state": "OK"
     },
     {
@@ -19,9 +19,9 @@
     },
     {
       "provider": "pinggy",
-      "url": "https://rbtmp-105-157-9-95.run.pinggy-free.link",
+      "url": "https://acogo-105-157-9-95.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-20T06:47:49Z"
+  "updated": "2026-12-20T07:47:52Z"
 }
