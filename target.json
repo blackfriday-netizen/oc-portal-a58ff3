@@ -1,5 +1,5 @@
 {
-  "target": "https://jjpxb-105-157-105-121.run.pinggy-free.link",
+  "target": "https://mphih-105-157-105-121.run.pinggy-free.link",
   "active_provider": "pinggy",
   "tiers": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "provider": "serveo",
-      "url": "https://4840c0243ae17309-105-157-105-121.serveousercontent.com",
+      "url": "https://bbddf82b4876c066-105-157-105-121.serveousercontent.com",
       "state": "OK"
     },
     {
@@ -19,9 +19,9 @@
     },
     {
       "provider": "pinggy",
-      "url": "https://jjpxb-105-157-105-121.run.pinggy-free.link",
+      "url": "https://mphih-105-157-105-121.run.pinggy-free.link",
       "state": "OK"
     }
   ],
-  "updated": "2026-12-21T06:31:45Z"
+  "updated": "2026-12-21T07:31:43Z"
 }
